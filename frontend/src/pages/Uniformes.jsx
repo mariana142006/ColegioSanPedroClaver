@@ -68,6 +68,7 @@ function Uniformes() {
 const cargarUniformes = async () => {
     try {
       const respuesta = await api.get("/uniformes");
+      console.log("UNIFORMES RECIBIDOS DEL BACKEND:", respuesta.data);
       setUniformes(respuesta.data);
     } catch (error) {
       console.log(error);
